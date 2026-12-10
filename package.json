@@ -35,7 +35,7 @@
     "react-dom": "^19.2.8",
     "three": "^0.186.0",
     "uuid": "^14.0.2",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
